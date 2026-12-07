@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">Shivam Kumar — Clash of Code</title>
+  <desc id="desc">An animated night sky and an isometric code village with glowing towers.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#081426"/>
+      <stop offset="0.58" stop-color="#171632"/>
+      <stop offset="1" stop-color="#391b4a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff2ac"/>
+      <stop offset="0.52" stop-color="#f8c75c"/>
+      <stop offset="1" stop-color="#bb7130"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#433a70"/>
+      <stop offset="1" stop-color="#181b3e"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#32254e"/>
+      <stop offset="1" stop-color="#10172f"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="0" stop-color="#e1aa58" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#e1aa58" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse" patternTransform="skewY(-20)">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#b397ce" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <style>
+      .star { animation: twinkle 3s ease-in-out infinite alternate; }
+      .star:nth-of-type(2n) { animation-delay: 1.4s; }
+      .float { animation: hover 4s ease-in-out infinite; }
+      .float2 { animation: hover 5s ease-in-out 1s infinite; }
+      .torch { animation: flame 1.3s ease-in-out infinite alternate; }
+      .torch2 { animation-delay: .6s; }
+      @keyframes twinkle { from { opacity: .25; } to { opacity: 1; } }
+      @keyframes hover { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+      @keyframes flame { from { opacity: .55; transform: scale(.86); } to { opacity: 1; transform: scale(1.15); } }
+      @media (prefers-reduced-motion: reduce) { .star,.float,.float2,.torch { animation: none; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="380" rx="24" fill="url(#night)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#grid)"/>
+  <circle cx="895" cy="162" r="210" fill="url(#halo)"/>
+  <path d="M0 298 C175 275 260 352 436 324 S760 334 946 301 1122 289 1200 321 L1200 380 0 380Z" fill="#0c1730" opacity=".72"/>
+  <path d="M0 340 C171 310 288 375 475 346 S807 355 998 331 1120 324 1200 344" fill="none" stroke="#ad74b0" stroke-opacity=".22" stroke-width="2"/>
+
+  <g fill="#ffe6a2">
+    <circle class="star" cx="67" cy="51" r="2"/>
+    <circle class="star" cx="205" cy="89" r="1.5"/>
+    <circle class="star" cx="416" cy="45" r="2"/>
+    <circle class="star" cx="551" cy="95" r="1.4"/>
+    <circle class="star" cx="678" cy="49" r="2"/>
+    <circle class="star" cx="1038" cy="70" r="1.6"/>
+    <circle class="star" cx="1152" cy="128" r="2"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="58" y="67" width="179" height="29" rx="14" fill="#f8c75c" fill-opacity=".14" stroke="#f8c75c" stroke-opacity=".48"/>
+    <text x="75" y="87" fill="#f8c75c" font-size="13" font-weight="700" letter-spacing="2.1">⚔  CLASH OF CODE</text>
+    <text x="56" y="171" fill="#fff9e9" font-size="67" font-weight="800" letter-spacing="-2">SHIVAM</text>
+    <text x="56" y="237" fill="url(#gold)" font-size="67" font-weight="800" letter-spacing="-2">KUMAR</text>
+    <rect x="58" y="259" width="60" height="4" rx="2" fill="#f8c75c"/>
+    <text x="58" y="295" fill="#d7d6e8" font-size="18" letter-spacing=".5">Building the next village, one commit at a time.</text>
+    <text x="58" y="326" fill="#a9abc8" font-size="13" letter-spacing="2.1">FULL-STACK  /  AI  /  DEVOPS</text>
+  </g>
+
+  <!-- Isometric floating island -->
+  <g class="float">
+    <ellipse cx="888" cy="337" rx="230" ry="26" fill="#040b19" opacity=".44" filter="url(#glow)"/>
+    <path d="M630 269 884 148 1150 269 887 365Z" fill="#0e1530" stroke="#9c6a80" stroke-opacity=".5" stroke-width="2"/>
+    <path d="M630 269 887 365 887 343 630 249Z" fill="#142543"/>
+    <path d="M887 365 1150 269 1150 249 887 343Z" fill="#1b1735"/>
+    <path d="M630 249 884 129 1150 249 887 343Z" fill="#2a3157" stroke="#9e82b2" stroke-opacity=".65" stroke-width="2"/>
+    <path d="M672 250 884 149 1107 250 887 321Z" fill="#212445" stroke="#e8bd73" stroke-opacity=".35"/>
+    <path d="M710 251 884 171 1072 251 887 302Z" fill="none" stroke="#dca861" stroke-opacity=".28" stroke-width="2"/>
+
+    <!-- Left side workshop -->
+    <g class="float2">
+      <path d="M701 224 762 195 821 224 759 252Z" fill="#b78969"/>
+      <path d="M701 224 759 252 759 289 701 261Z" fill="url(#front)"/>
+      <path d="M759 252 821 224 821 261 759 289Z" fill="url(#side)"/>
+      <path d="M693 219 762 185 829 219 759 250Z" fill="#6d4c71" stroke="#efc17b" stroke-width="3"/>
+      <path d="M701 217 762 187 821 217 760 245Z" fill="#75577c"/>
+      <path d="M715 254 735 263 735 277 715 267Z" fill="#f8c75c" opacity=".85"/>
+      <path d="M775 260 797 249 797 266 775 278Z" fill="#f8c75c" opacity=".7"/>
+    </g>
+
+    <!-- Central town hall -->
+    <path d="M812 194 891 155 973 195 893 232Z" fill="#756083"/>
+    <path d="M812 194 893 232 893 285 812 248Z" fill="url(#front)" stroke="#a8848f"/>
+    <path d="M893 232 973 195 973 247 893 285Z" fill="url(#side)" stroke="#a8848f"/>
+    <path d="M798 190 891 143 985 190 893 232Z" fill="#8c688b" stroke="#f8c75c" stroke-width="4"/>
+    <path d="M812 189 891 151 971 189 893 224Z" fill="#694f7e"/>
+    <path d="M834 216 891 189 950 216 893 244Z" fill="#b88c78" stroke="#f4cb87" stroke-width="2"/>
+    <path d="M842 217 891 194 942 217 893 239Z" fill="#594773"/>
+    <path d="M842 239 861 248 861 265 842 256Z M921 249 941 239 941 255 921 265Z" fill="#f8c75c"/>
+    <path d="M877 264 893 272 893 286 877 278Z M893 272 910 264 910 278 893 286Z" fill="#bd9e79"/>
+
+    <!-- Tall tower -->
+    <path d="M875 150 909 134 943 150 909 166Z" fill="#76638a"/>
+    <path d="M875 150 909 166 909 207 875 191Z" fill="#3f3a69"/>
+    <path d="M909 166 943 150 943 191 909 207Z" fill="#2c2851"/>
+    <path d="M866 148 909 127 952 148 909 168Z" fill="#f8c75c"/>
+    <path d="M875 148 909 132 943 148 909 163Z" fill="#734c72"/>
+    <path d="M891 117 909 89 927 117 909 125Z" fill="#f8c75c"/>
+    <path d="M909 89 927 117 909 125Z" fill="#c47a41"/>
+    <path d="M909 89V68" stroke="#f8c75c" stroke-width="3"/>
+    <path d="M910 69 943 76 910 85Z" fill="#efb64e"/>
+    <circle cx="909" cy="89" r="11" fill="#ffd785" opacity=".5" filter="url(#glow)"/>
+
+    <!-- Right side observatory -->
+    <path d="M974 224 1031 196 1088 224 1031 251Z" fill="#685173"/>
+    <path d="M974 224 1031 251 1031 279 974 253Z" fill="#3d355f"/>
+    <path d="M1031 251 1088 224 1088 252 1031 279Z" fill="#222342"/>
+    <path d="M967 219 1031 187 1095 219 1031 250Z" fill="#805b82" stroke="#edc17e" stroke-width="3"/>
+    <path d="M997 217 1031 200 1066 217 1031 233Z" fill="#2c254d" stroke="#f8c75c" stroke-opacity=".7"/>
+    <ellipse cx="1031" cy="217" rx="19" ry="8" fill="#bd9aaf"/>
+    <path d="M1030 208 1025 176 1036 176 1032 208Z" fill="#c8acba"/>
+    <circle cx="1030" cy="173" r="8" fill="#f8c75c"/>
+    <circle cx="1030" cy="173" r="16" fill="#f8c75c" opacity=".35" filter="url(#glow)"/>
+
+    <!-- Paths and lights -->
+    <path d="M759 290 832 319 893 291 967 322 1030 282" fill="none" stroke="#f8c75c" stroke-opacity=".5" stroke-width="3" stroke-dasharray="3 8"/>
+    <circle class="torch" cx="798" cy="282" r="5" fill="#ffd36e"/>
+    <circle class="torch torch2" cx="987" cy="293" r="5" fill="#ffd36e"/>
+    <circle cx="798" cy="282" r="13" fill="#f8c75c" opacity=".35" filter="url(#glow)"/>
+    <circle cx="987" cy="293" r="13" fill="#f8c75c" opacity=".35" filter="url(#glow)"/>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="378" rx="23" fill="none" stroke="#f8c75c" stroke-opacity=".32" stroke-width="2"/>
+</svg>
