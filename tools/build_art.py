@@ -136,7 +136,7 @@ def banner():
 {text("Shivam Kumar", 56, 178, 92, CREAM)}
 {text("I build web apps, test them", 60, 244, 35, "#d9d3f0", "regular")}
 {text("and get them live.", 60, 286, 35, "#d9d3f0", "regular")}
-{text("Full-stack, applied AI, DevOps", 60, 346, 28, GOLD, "regular")}
+{text("Full-stack, DevOps", 60, 346, 28, GOLD, "regular")}
 {"".join(g.out)}</svg>'''
 
 def card_html(name, shots):

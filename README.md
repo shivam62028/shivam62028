@@ -1,5 +1,5 @@
 <p>
-  <img src="./assets/village.svg" width="100%" alt="Shivam Kumar. I build web apps, test them and get them live. Full-stack, applied AI, DevOps." />
+  <img src="./assets/village.svg" width="100%" alt="Shivam Kumar. I build web apps, test them and get them live. Full-stack, DevOps." />
 </p>
 
 <p align="center">
